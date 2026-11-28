@@ -6,4 +6,4 @@ Esta carpeta contiene la documentación metodológica y técnica del proyecto.
 - Diccionario de variables.
 - Informes de análisis.
 - Conclusiones.
-- Referencias bibliográficas.
+- Referencias bibliográficas
